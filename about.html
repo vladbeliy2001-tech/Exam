@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об авторе — GameVerse</title>
+    <meta name="description" content="Информация об авторе сайта GameVerse, контакты и источники.">
+</head>
+<body>
+
+    <header>
+        <h1>🎮 GameVerse — Об авторе</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="materials.html">Материалы</a></li>
+                <li><a href="about.html">Об авторе</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <article>
+            <h2>Об авторе проекта</h2>
+            <p>
+                Привет! Меня зовут Владислав Дулькин, и я создал этот сайт как итоговый проект
+                по курсу HTML. Я увлекаюсь видеоиграми с детства и хочу поделиться
+                своей страстью с другими.
+            </p>
+            <p>
+                Моя любимая игра — <strong>The Legend of Zelda: Breath of the Wild</strong>.
+                Я считаю, что видеоигры — это не просто развлечение, а полноценное
+                искусство, способное рассказывать истории, вызывать эмоции
+                и объединять людей по всему миру.
+            </p>
+            <img src="images/author_avatar.jpg"
+                 alt="Аватар автора сайта — стилизованный игровой персонаж"
+                 width="200" height="200"
+                 loading="lazy">
+        </article>
+
+        <section>
+            <h2>Контактная информация (hCard)</h2>
+            <p>
+                Ниже представлена контактная карточка, размеченная с помощью
+                микроформата <strong>hCard</strong>:
+            </p>
+            <div class="vcard">
+                <span class="fn">Владислав Дулькин</span><br>
+                <span class="nickname">VladDulkin</span><br>
+                <a class="email" href="mailto:vladislav.dulkin@example.com">vladislav.dulkin@example.com</a><br>
+                <span class="url">https://trisha00001.github.io/my-project.github.io/</span><br>
+                <span class="adr">
+                    <span class="locality">Москва</span>,
+                    <span class="country-name">Россия</span>
+                </span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Учебный пример: hRecipe</h2>
+            <p>
+                Ниже — пример разметки рецепта с помощью микроформата
+                <strong>hRecipe</strong>. Тематически он связан с видеоиграми:
+                это «рецепт» идеального игрового вечера:
+            </p>
+            <div class="hrecipe">
+                <h3 class="fn">Идеальный игровой вечер</h3>
+                <p class="summary">Рецепт отличного вечера для любителей видеоигр.</p>
+                <p>
+                    Время подготовки: <span class="duration">15 минут</span><br>
+                    Порций: <span class="yield">1 человек</span>
+                </p>
+                <h4>Ингредиенты:</h4>
+                <ul>
+                    <li class="ingredient">1 × любимая видеоигра</li>
+                    <li class="ingredient">1 × удобное кресло или диван</li>
+                    <li class="ingredient">1 × геймпад или клавиатура с мышью</li>
+                    <li class="ingredient">500 мл любимого напитка</li>
+                    <li class="ingredient">200 г закусок (чипсы, орехи)</li>
+                    <li class="ingredient">1 × наушники с хорошим звуком</li>
+                </ul>
+                <h4>Инструкция:</h4>
+                <ol class="instructions">
+                    <li class="instruction">Подготовьте игровое место: удобно устройтесь, проверьте заряд устройств.</li>
+                    <li class="instruction">Запустите любимую игру и настройте громкость.</li>
+                    <li class="instruction">Приготовьте напитки и закуски в пределах досягаемости.</li>
+                    <li class="instruction">Включите «не беспокоить» на телефоне.</li>
+                    <li class="instruction">Погрузитесь в игровой мир и наслаждайтесь!</li>
+                </ol>
+            </div>
+        </section>
+
+        <section itemscope itemtype="https://schema.org/VideoGame">
+            <h2>Микроданные: любимая игра</h2>
+            <p>
+                Информация о любимой игре размечена с помощью микроданных
+                (<code>itemscope</code>, <code>itemtype</code>, <code>itemprop</code>):
+            </p>
+            <div>
+                <p>
+                    Название:
+                    <span itemprop="name">The Legend of Zelda: Breath of the Wild</span>
+                </p>
+                <p>
+                    Жанр:
+                    <span itemprop="genre">Action-adventure</span>
+                </p>
+                <p>
+                    Разработчик:
+                    <span itemprop="author" itemscope itemtype="https://schema.org/Organization">
+                        <span itemprop="name">Nintendo EPD</span>
+                    </span>
+                </p>
+                <p>
+                    Дата выхода:
+                    <span itemprop="datePublished">2017-03-03</span>
+                </p>
+                <p>
+                    Платформы:
+                    <span itemprop="gamePlatform">Nintendo Switch</span>,
+                    <span itemprop="gamePlatform">Wii U</span>
+                </p>
+                <p>
+                    Рейтинг:
+                    <span itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating">
+                        <span itemprop="ratingValue">9.7</span> /
+                        <span itemprop="bestRating">10</span>
+                        (на основе <span itemprop="ratingCount">150</span> оценок)
+                    </span>
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Источники</h2>
+            <ul>
+                <li>Факты и цифры: <a href="https://en.wikipedia.org/wiki/Video_game_industry" target="_blank" rel="noopener">Wikipedia — Video game industry</a></li>
+                <li>Оценки игр: <a href="https://www.metacritic.com/game/" target="_blank" rel="noopener">Metacritic</a></li>
+                <li>Изображения: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> (лицензия Unsplash License)</li>
+                <li>Микроформаты: <a href="http://microformats.org/wiki/hcard" target="_blank" rel="noopener">microformats.org — hCard</a>,
+                    <a href="http://microformats.org/wiki/hrecipe" target="_blank" rel="noopener">microformats.org — hRecipe</a></li>
+                <li>Схема микроданных: <a href="https://schema.org/VideoGame" target="_blank" rel="noopener">schema.org — VideoGame</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Результаты проверки</h2>
+            <p>
+                Разметка проверена с помощью следующих валидаторов:
+            </p>
+            <ul>
+                <li>
+                    <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C Markup Validator</a> —
+                    HTML-код проверен, критических ошибок не обнаружено.
+                </li>
+                <li>
+                    <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Google Rich Results Test</a> —
+                    микроданные распознаются корректно.
+                </li>
+            </ul>
+        </section>
+
+        <aside>
+            <h2>Связаться со мной</h2>
+            <p>
+                Если у вас есть вопросы или предложения, напишите мне:
+                <a href="mailto:vladislav.dulkin@example.com">vladislav.dulkin@example.com</a>
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GameVerse. Создано в учебных целях.</p>
+        <p><a href="index.html">На главную</a></p>
+    </footer>
+
+</body>
+</html>
